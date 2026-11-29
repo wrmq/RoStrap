@@ -1,20 +1,19 @@
 # RoStrap
 
-A Roblox launcher for Windows. **RoStrap Serene** starts Roblox with your FastFlags, mods and settings, shows your friends and private servers, and keeps Roblox and itself up to date.
+A Roblox launcher for Windows. **RoStrap Serene** starts Roblox with your FastFlags, mods and settings, shows your friends and private servers, lets you change your avatar, and keeps Roblox and itself up to date.
 
 **[Download RoStrapSerene.exe](https://github.com/wrmq/RoStrap/releases/latest/download/RoStrapSerene.exe)**
 
 Windows 10 or 11, 64 bit. Nothing to install: download it and run it.
 
-## New in 2.8
+## New in 2.9
 
 | | |
 |---|---|
-| **Friends** | See who's online and what they're playing, then join them in one click |
-| **Private servers** | Yours and the ones you're invited to, with a search for names, games and owners |
-| **Join from a link** | Paste a server, private server or profile link and jump straight in |
-| **Discord status** | Show your game on Discord with a Join button for friends. Off until you switch it on in Settings |
-| **What's new** | After an update, RoStrap shows what changed |
+| **Shaders** | New looks for every game on the Mods page, from glow and richer colours to chunky pixels and old TV lines, without touching Roblox |
+| **Avatar editor** | Click your avatar at the top to change what you wear, your skin colour and your size |
+| **Old looks** | Wear one of your Roblox outfits, or any look you had before. RoStrap keeps them for you |
+| **Maximized window** | Drag it down from the top or double click to get it back, and it stays above the taskbar |
 
 ## What it does
 
@@ -22,14 +21,19 @@ Windows 10 or 11, 64 bit. Nothing to install: download it and run it.
 |---|---|
 | **Home** | Your last and favourite games, Play, and Open Roblox |
 | **Friends** | Round avatars like on Roblox, with who's playing what, and your private servers under them |
+| **Avatar** | Change what you wear, your skin colour and your size, and wear your outfits or any look you had before |
 | **FastFlags** | An editor with ready-made sets, plus profiles you can switch between, import and export |
-| **Mods** | Your own font, mouse cursors, painted sky presets or your own sky, and your own replacement files |
+| **Mods** | Shaders, your own font, mouse cursors, painted sky presets or your own sky, and your own replacement files |
 | **Auto rejoin** | Gets you back into the game after a disconnect (off by default) |
 | **Roblox updates** | New Roblox versions download in the background while Roblox isn't open |
 
+## Shaders
+
+RoStrap draws the shaders over the Roblox window, the way a screen recorder sees it. Nothing is loaded into Roblox and its files stay as they are. They add about one frame of delay, and Ctrl+Shift+F in Roblox hides them. The low quality looks are only a style: they don't make Roblox run faster.
+
 ## Your Roblox login
 
-The Friends page uses the login of the Roblox app on your PC, so there's nothing to sign into in RoStrap. It reads it only for that page, keeps it in memory, never saves it anywhere and only ever sends it to roblox.com. If the Roblox app isn't logged in, the page asks you to log in there first.
+Friends, Avatar and your picture at the top use the login of the Roblox app on your PC, so there's nothing to sign into in RoStrap. It keeps the login in memory only while it needs it, never saves it anywhere and only ever sends it to roblox.com. If the Roblox app isn't logged in, those pages ask you to log in there first.
 
 ## Privacy
 
@@ -37,15 +41,15 @@ RoStrap has no account, no ads and no tracking. It only talks to:
 
 | | |
 |---|---|
-| **Roblox** | Game names and pictures, your friends and private servers, and Roblox updates |
+| **Roblox** | Game names and pictures, your friends and private servers, your avatar, and Roblox updates |
 | **GitHub** | Checking these releases for a newer RoStrap |
 | **Discord** | Only the Discord app on your own PC, and only if you switch the Discord status on |
 
-Settings stay on your PC, in `%LOCALAPPDATA%\RoStrap`.
+The shaders only look at the Roblox window on your PC, and nothing of it is sent anywhere. Settings and your old looks stay on your PC, in `%LOCALAPPDATA%\RoStrap`.
 
 ## Safety
 
-Every release is checked on VirusTotal before it goes up. 2.8: **0 of 69** security vendors flagged it ([report](https://www.virustotal.com/gui/file/5d3d61162583c7f150fee4ea7a9fa9340e347ab97193eb1606f8d9b23c12d2cb)).
+Every release is checked on VirusTotal before it goes up. 2.9: **0 of 67** security vendors flagged it ([report](https://www.virustotal.com/gui/file/34a1f31247c42afa681058da4c92354a5a3cfb68a0da6f2c6df00f2702175e6d)).
 
 The first time you run it, Windows may say "Windows protected your PC", because the exe isn't code-signed. Click **More info**, then **Run anyway**.
 
